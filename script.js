@@ -147,21 +147,24 @@ function displayForecast(forecastData) {
 function searchWeather(city) {
   const searchCity = city.trim().toLowerCase();
 
+  // Check empty input
   if (searchCity === "") {
     message.textContent = "Please enter a city name.";
-
     return;
   }
 
+  // Find city weather information
   const data = weatherData[searchCity];
 
+  // Check whether city exists
   if (data) {
     displayWeather(data);
+
+    // Clear search input
+    cityInput.value = "";
   } else {
     message.textContent =
       "City not found. Try Badulla, Gampaha, Colombo, Kandy or Matara.";
-
-    cityInput.focus();
   }
 }
 
