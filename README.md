@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Weatherly – Weather Application
 
 A responsive weather application built with HTML, CSS, and JavaScript. This project is part of my frontend development learning journey.
@@ -52,4 +52,4 @@ GitHub: https://github.com/ravinduvimukthi
 =======
 # weatherly-weather-app
 A responsive weather application built using HTML, CSS and JavaScript.
->>>>>>> 8cfffab60bb07d25cc8f5b4d1adc67a2d44cf62f
+

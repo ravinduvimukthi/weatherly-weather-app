@@ -82,6 +82,8 @@ const message = document.getElementById("message");
 
 const forecastContainer = document.getElementById("forecast-list");
 
+const dateElement = document.getElementById("date");
+
 // ===================================
 // 3. DISPLAY WEATHER INFORMATION
 // ===================================
@@ -104,6 +106,19 @@ function displayWeather(data) {
   message.textContent = "";
 
   console.log("Weather displayed:", data);
+}
+
+function displayCurrentDate() {
+  const today = new Date();
+
+  const formattedDate = new Intl.DateTimeFormat("en-US", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  }).format(today);
+
+  dateElement.textContent = formattedDate;
 }
 
 function displayForecast(forecastData) {
@@ -168,3 +183,4 @@ searchForm.addEventListener("submit", function (event) {
 
 displayWeather(weatherData.gampaha);
 displayForecast(forecast);
+displayCurrentDate();
