@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Weatherly | Weather App</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="weather-container">
+      <header class="header">
+        <h1>Weatherly<span>.</span></h1>
+        <p>Your daily weather companion</p>
+      </header>
+
+      <!-- Search Section -->
+      <form class="search-box" id="search-form">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Search your city..."
+          autocomplete="off"
+        />
+
+        <button type="submit">Search</button>
+      </form>
+
+      <p id="message" class="message"></p>
+
+      <!-- Weather Information -->
+      <section class="weather-card">
+        <div class="location">
+          <p>Current Weather</p>
+          <h2 id="city-name">Badulla</h2>
+          <span id="date">Today</span>
+        </div>
+
+        <div class="weather-main">
+          <div class="weather-icon" id="weather-icon">☀️</div>
+
+          <div class="temperature">
+            <h1 id="temperature">28°</h1>
+            <p id="condition">Sunny</p>
+          </div>
+        </div>
+
+        <div class="weather-details">
+          <div class="detail-box">
+            <span>💧</span>
+            <div>
+              <p>Humidity</p>
+              <h3 id="humidity">65%</h3>
+            </div>
+          </div>
+
+          <div class="detail-box">
+            <span>💨</span>
+            <div>
+              <p>Wind Speed</p>
+              <h3 id="wind">12 km/h</h3>
+            </div>
+          </div>
+
+          <div class="detail-box">
+            <span>🌡️</span>
+            <div>
+              <p>Feels Like</p>
+              <h3 id="feelsLike">24°</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Weather Forecast -->
+      <section class="forecast-section">
+        <h3>5-Day Forecast</h3>
+
+        <div id="forecast-list" class="forecast-list">
+          <!-- JavaScript creates forecast cards here -->
+        </div>
+      </section>
+
+      <footer>
+        <p>Made with JavaScript ❤️</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
